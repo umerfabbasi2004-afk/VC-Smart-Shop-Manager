@@ -1,0 +1,6 @@
+{
+  "name": "Karachi Smart Shop Manager",
+  "description": "Local-first retail sales manager for small shops in Karachi with offline IndexedDB storage, precise PKR calculations, historical lookup, analytics, daily reports, and business notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
